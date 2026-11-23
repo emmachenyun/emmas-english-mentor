@@ -51,7 +51,8 @@ th{background:#f6eddd;color:#655f4e}td,th{border-bottom:1px solid #ebdfce}tr:hov
 <section id="dashboard" class="view"><div class="story-banner"><div class="art">🌻 ☕</div><div><h2>Little steps, lasting memories.</h2><p>像在溫暖的小咖啡館慢慢學英文。每天 10–15 分鐘，先理解、再回想、最後練習說出來。不是背得快，而是記得久。</p></div></div><div class="grid2"><div class="panel"><h3>熟悉度分布</h3><div id="levels"></div><p class="muted hint">L0 不熟／待測；L1 看懂意思；L2 能主動回想；L3 能正確造句；L4 跨時間穩定熟練。等級需要實際練習驗證。</p></div><div class="panel"><h3>今天優先做什麼？</h3><div id="priority"></div><button class="btn primary" onclick="switchTab('review')">開始今日複習</button></div></div><div class="panel"><h3>EB PRO Day 1–4 測驗紀錄</h3><p>英文→中文首輪：<b>60／80 不重複片語</b>（已作答紀錄，不代表都熟練）。Day 3 單字卡：<b>18 known／2 missed</b>；曾錯 <b>measure ingredients</b>、<b>put away things</b>。</p><p class="muted hint">近期容易混淆：look up directions、dress up for events、pack snacks、try on clothes。另有中文→英文精確拼字、冠詞、複數、介系詞等弱點。</p><div class="notice">提醒：本頁不會把「曾學過」自動算成「已掌握」。資料初始熟悉度為保守估計，可在複習後自行調整。</div></div></section>
 <section id="library" class="view hidden"><div class="panel"><h3>全部學習內容 <span id="libcount" class="muted hint"></span></h3><div class="filters"><input id="search" type="search" placeholder="搜尋英文、中文、筆記、例句…" oninput="renderLibrary()"><select id="cat" onchange="renderLibrary()"><option value="">所有分類</option><option>單字</option><option>片語</option><option>文法</option></select><select id="src" onchange="renderLibrary()"><option value="">所有來源</option></select><select id="lev" onchange="renderLibrary()"><option value="">所有熟悉度</option><option value="0">L0 需補強</option><option value="1">L1 理解</option><option value="2">L2 回想</option><option value="3">L3 應用</option><option value="4">L4 穩定</option></select></div><p class="muted hint">例句有英文、中文翻譯及來源標示。標記「補充例句」的內容是額外教學示例，並非 EB PRO 教材原句；教材原句可點「編輯」另外填寫。</p><div class="tablewrap"><table><thead><tr><th>英文／文法</th><th>中文／重點</th><th>例句（英文＋中文）</th><th>來源</th><th>熟悉度</th><th>下次複習</th><th>操作</th></tr></thead><tbody id="rows"></tbody></table></div></div></section>
 <section id="review" class="view hidden"><div class="panel"><div class="row"><h3 style="margin-right:auto">間隔複習卡片</h3><select id="reviewScope"><option value="due">到期＋尚未測過</option><option value="weak">只練 L0 弱項</option><option value="eb">EB PRO Day 1–4</option><option value="all">全部隨機複習</option></select><select id="reviewMode"><option value="en">英文 → 中文（優先）</option><option value="zh">中文 → 英文</option></select><button class="btn" onclick="startReview()">重新抽題</button></div><p class="muted hint">每次最多 15 題。先自己想答案，再按「揭露答案」；依真實表現選熟悉度，系統自動安排下次複習。</p><div id="reviewBox"></div></div></section>
-<section id="grammar" class="view hidden"><div class="story-banner"><div class="art">🌻 📖</div><div><h2>Grammar, made simple.</h2><p>用 13 歲也能懂的生活比喻、公式、常見陷阱和例句，建立真正理解，而不是死背規則。</p></div></div><div class="panel grammar-path">
+<section id="grammar" class="view hidden"><div class="story-banner"><div class="art">🌻 📖</div><div><h2>Grammar, made simple.</h2><p>用 13 歲也能懂的生活比喻、公式、常見陷阱和例句，建立真正理解，而不是死背規則。</p></div></div><div class="panel" id="grammarLevel48"><h3>📍 Grammar Level 4.8｜學習進度</h3><p><strong>已完成 Level 4.8，下一階段 Level 4.9</strong> · Grade 7–8 練習</p><p>✅ 已掌握：have been + V-ing、will have + V3。🎯 待加強：現在／過去／未來完成進行式時間線、by / until、wait for、arrive at / in、限定詞。</p><p>最近五題：第 3 題完全符合題意；第 1 題應用 am studying；第 2 題補 my English homework；第 4 題 had waited 文法可接受，強調持續可用 had been waiting；第 5 題需用 will have been studying。</p></div><div class="panel" id="grammarLevel49"><h3>✍️ Grammar Level 4.9｜主動造句</h3><p class="muted">四題不提供答案提示；交卷後顯示參考句、文法解析，並記錄 1／3／7／14／30 天複習日期。開放式造句不會由網站自動判定對錯，請自行核對後選擇掌握程度。</p><form id="level49Form"><div id="level49Questions"></div><button class="btn primary" type="submit">交卷・顯示解析</button></form><div id="level49Results" aria-live="polite"></div><p id="level49Progress" class="muted"></p></div>
+<div class="panel grammar-path">
 <h3>🌻 文法學習四步驟</h3>
 <p>先用簡單比喻理解 → 做不看答案的小測驗 → 交卷後查看錯因 → 自動安排間隔複習。</p>
 <div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn primary" type="button" onclick="startGrammarQuiz('due')">開始今日文法複習</button><button class="btn" type="button" onclick="startGrammarQuiz('all')">挑戰全部文法</button><span id="grammarProgress" class="muted"></span></div>
@@ -106,4 +107,28 @@ function submitGrammarQuiz(event){
  form.prepend(p);renderGrammarProgress();
 }
 renderGrammarProgress();
+</script><script>
+(function(){
+const questions=[
+{zh:'我現在正在等老師。',answer:'I am waiting for my teacher.',explain:'現在正在發生：am/is/are + V-ing；wait for + 人。'},
+{zh:'我從早上九點開始就一直在等老師。',answer:'I have been waiting for my teacher since 9 a.m.',explain:'從過去持續到現在：have/has been + V-ing；since + 起始時間。'},
+{zh:'昨天老師抵達時，我已經等了兩個小時。（強調持續過程）',answer:'When my teacher arrived yesterday, I had been waiting for two hours.',explain:'過去某時間點之前已持續：had been + V-ing；for + 時間長度。'},
+{zh:'到明天下午三點，我就已經學英文五個小時了。（強調持續過程）',answer:'By 3 p.m. tomorrow, I will have been studying English for five hours.',explain:'到未來某時將已持續：will have been + V-ing；by + 截止時間。'}
+];
+const key='emma_grammar_level49_progress_v1';
+let state={};try{state=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){}
+const list=document.getElementById('level49Questions'),form=document.getElementById('level49Form'),results=document.getElementById('level49Results'),progress=document.getElementById('level49Progress');
+if(!list||!form||!results)return;
+function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch(e){alert('無法儲存本機複習紀錄，請檢查瀏覽器設定。')}}
+function nextDate(days){const d=new Date();d.setDate(d.getDate()+days);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
+function showProgress(){progress.textContent=state.due?'上次練習：'+state.last+'｜下次複習：'+state.due+'｜連續掌握：'+(state.streak||0)+' 次':'尚未提交 Level 4.9。'}
+list.innerHTML=questions.map((q,i)=>'<div class="quiz-question"><h4>'+(i+1)+'. '+q.zh+'</h4><textarea name="answer'+i+'" rows="2" required placeholder="Write your English sentence..." style="width:100%"></textarea></div>').join('');
+form.addEventListener('submit',function(e){
+e.preventDefault();const answers=questions.map((q,i)=>form.elements['answer'+i].value.trim());if(answers.some(x=>!x)){alert('請完成全部四題。');return}
+state.answers=answers;state.last=nextDate(0);save();form.querySelectorAll('textarea').forEach(el=>el.readOnly=true);form.querySelector('button[type="submit"]').disabled=true;
+results.innerHTML=questions.map((q,i)=>{const div=document.createElement('div');div.className='quiz-feedback';const title=document.createElement('strong');title.textContent=(i+1)+'. 參考答案：'+q.answer;const mine=document.createElement('p');mine.textContent='你的答案：'+answers[i];const explanation=document.createElement('p');explanation.textContent='解析：'+q.explain;div.append(title,mine,explanation);return div.outerHTML}).join('')+'<p>參考答案不是唯一正解；請檢查時態、been、V3、V-ing、介系詞與語意，勿將合理替代表達視為錯誤。</p><div class="row"><button class="btn primary" type="button" id="level49Mastered">四題都掌握</button><button class="btn" type="button" id="level49Review">仍需複習</button></div>';
+document.getElementById('level49Mastered').onclick=()=>{state.streak=Math.min((state.streak||0)+1,5);state.due=nextDate([1,3,7,14,30][state.streak-1]);save();showProgress();results.querySelectorAll('button').forEach(b=>b.disabled=true)};
+document.getElementById('level49Review').onclick=()=>{state.streak=0;state.due=nextDate(1);save();showProgress();results.querySelectorAll('button').forEach(b=>b.disabled=true)};
+});showProgress();
+})();
 </script></body></html>
