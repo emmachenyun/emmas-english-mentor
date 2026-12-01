@@ -267,5 +267,124 @@
       "rewardsApplied": false
     }
   ],
-  "note": "Observed levels are session evidence only; browser mastery is not overwritten. No private diary text."
+  "note": "Observed levels are session evidence only; browser mastery is not overwritten. No private diary text.",
+  "selfReportedWeaknesses": [
+    {
+      "term": "concentrate",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "accurate",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "reluctant",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "rewarding",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "convincing",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "impressive",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "approve",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "approach",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "disturbing",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "interrupt",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "disruption",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "interrupted",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "improvement",
+      "date": "2026-12-01",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "單字",
+      "observedLevel": null
+    }
+  ]
 }
