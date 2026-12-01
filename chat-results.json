@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "sessions": [
+    {
+      "id": "2026-11-30-night",
+      "completed": "2026-12-01",
+      "main": {
+        "correct": 16,
+        "total": 20
+      },
+      "review": {
+        "correct": 3,
+        "total": 5
+      },
+      "records": [
+        {
+          "question": "1",
+          "term": "concentrate",
+          "category": "單字",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "2",
+          "term": "reluctant",
+          "category": "單字",
+          "correct": false,
+          "evidence": "recognition",
+          "observedLevel": 0,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "3",
+          "term": "feedback",
+          "category": "單字",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "4",
+          "term": "misleading",
+          "category": "單字",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "5",
+          "term": "rewarding",
+          "category": "單字",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "6",
+          "term": "appreciate",
+          "category": "單字",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "7",
+          "term": "interrupt",
+          "category": "單字",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "8",
+          "term": "disrupt",
+          "category": "單字",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "9",
+          "term": "manage to + V",
+          "category": "文法與片語",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "10",
+          "term": "suggest + V-ing",
+          "category": "文法與片語",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "11",
+          "term": "look forward to + V-ing",
+          "category": "文法與片語",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "12",
+          "term": "be accustomed to + V-ing",
+          "category": "文法與片語",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "13",
+          "term": "未來完成式",
+          "category": "文法與片語",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "14",
+          "term": "現在完成式",
+          "category": "文法與片語",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "15",
+          "term": "arrive at",
+          "category": "文法與片語",
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "16",
+          "term": "despite + noun / V-ing",
+          "category": "文法與片語",
+          "correct": false,
+          "evidence": "recognition",
+          "observedLevel": 0,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "17",
+          "term": "improvement",
+          "category": "單字",
+          "correct": true,
+          "evidence": "recall",
+          "observedLevel": 2,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "18",
+          "term": "gratitude",
+          "category": "單字",
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "19",
+          "term": "forgiven",
+          "category": "單字",
+          "correct": true,
+          "evidence": "recall",
+          "observedLevel": 2,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "20",
+          "term": "第二類條件句",
+          "category": "文法與片語",
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "R1",
+          "term": "can + V",
+          "category": "文法與片語",
+          "correct": true,
+          "evidence": "recall",
+          "observedLevel": 2,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "R2",
+          "term": "doesn't + V",
+          "category": "文法與片語",
+          "correct": true,
+          "evidence": "recall",
+          "observedLevel": 2,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "R3",
+          "term": "第二類條件句",
+          "category": "文法與片語",
+          "correct": true,
+          "evidence": "recall",
+          "observedLevel": 2,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "R4",
+          "term": "間接問句",
+          "category": "文法與片語",
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "R5",
+          "term": "過去簡單式",
+          "category": "文法與片語",
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-02"
+        }
+      ],
+      "reviewDates": [
+        "2026-12-02",
+        "2026-12-04",
+        "2026-12-08",
+        "2026-12-15",
+        "2026-12-31"
+      ],
+      "writing": {
+        "score": 73,
+        "topics": [
+          "past tense",
+          "modal + base verb",
+          "in English",
+          "express thoughts",
+          "connected speech",
+          "struggle with",
+          "fluently",
+          "especially",
+          "vocabulary",
+          "grammar",
+          "grateful",
+          "improve listening skills"
+        ]
+      },
+      "songSubmitted": false,
+      "rewardsApplied": false
+    }
+  ],
+  "note": "Observed levels are session evidence only; browser mastery is not overwritten. No private diary text."
+}
