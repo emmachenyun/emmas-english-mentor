@@ -265,6 +265,232 @@
       },
       "songSubmitted": false,
       "rewardsApplied": false
+    },
+    {
+      "id": "2026-12-01-eb-experts-day10-en-zh",
+      "date": "2026-12-01",
+      "completed": "2026-12-01",
+      "type": "EB PRO Experts Day 10 英翻中",
+      "correct": 16.5,
+      "total": 20,
+      "main": {
+        "correct": 16.5,
+        "total": 20
+      },
+      "fullyCorrect": 14,
+      "partialCorrect": 5,
+      "incorrect": 1,
+      "scorePercent": 82.5,
+      "records": [
+        {
+          "question": "1",
+          "term": "address global challenges",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "2",
+          "term": "balance work and family",
+          "category": "片語",
+          "correct": false,
+          "score": 0.5,
+          "evidence": "recognition",
+          "observedLevel": 0,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "3",
+          "term": "be fashionable",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "4",
+          "term": "change our ways",
+          "category": "片語",
+          "correct": false,
+          "score": 0.5,
+          "evidence": "recognition",
+          "observedLevel": 0,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "5",
+          "term": "choose an outfit",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "6",
+          "term": "collaborate internationally",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "7",
+          "term": "communicate with your family",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "8",
+          "term": "create family traditions",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "9",
+          "term": "develop a personal style",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "10",
+          "term": "express individuality",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "11",
+          "term": "follow style icons",
+          "category": "片語",
+          "correct": false,
+          "score": 0.5,
+          "evidence": "recognition",
+          "observedLevel": 0,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "12",
+          "term": "promote awareness",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "13",
+          "term": "promote peace",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "14",
+          "term": "raise children",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "15",
+          "term": "shop for accessories",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "16",
+          "term": "spend quality family time",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "17",
+          "term": "stay up to date",
+          "category": "片語",
+          "correct": false,
+          "score": 0.5,
+          "evidence": "recognition",
+          "observedLevel": 0,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "18",
+          "term": "support humanitarian efforts",
+          "category": "片語",
+          "correct": false,
+          "score": 0,
+          "evidence": "recognition",
+          "observedLevel": 0,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "19",
+          "term": "support your kids",
+          "category": "片語",
+          "correct": true,
+          "score": 1,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-02"
+        },
+        {
+          "question": "20",
+          "term": "teach values",
+          "category": "片語",
+          "correct": false,
+          "score": 0.5,
+          "evidence": "recognition",
+          "observedLevel": 0,
+          "due": "2026-12-02"
+        }
+      ],
+      "reviewDates": [
+        "2026-12-02",
+        "2026-12-04",
+        "2026-12-08",
+        "2026-12-15",
+        "2026-12-31"
+      ],
+      "rewardsApplied": false
     }
   ],
   "note": "Observed levels are session evidence only; browser mastery is not overwritten. No private diary text.",
@@ -385,6 +611,60 @@
       "due": "2026-12-02",
       "category": "單字",
       "observedLevel": null
+    },
+    {
+      "term": "balance work and family",
+      "date": "2026-12-01",
+      "status": "quiz_weakness",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "片語",
+      "observedLevel": 0
+    },
+    {
+      "term": "change our ways",
+      "date": "2026-12-01",
+      "status": "quiz_weakness",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "片語",
+      "observedLevel": 0
+    },
+    {
+      "term": "follow style icons",
+      "date": "2026-12-01",
+      "status": "quiz_weakness",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "片語",
+      "observedLevel": 0
+    },
+    {
+      "term": "stay up to date",
+      "date": "2026-12-01",
+      "status": "quiz_weakness",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "片語",
+      "observedLevel": 0
+    },
+    {
+      "term": "support humanitarian efforts",
+      "date": "2026-12-01",
+      "status": "quiz_weakness",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "片語",
+      "observedLevel": 0
+    },
+    {
+      "term": "teach values",
+      "date": "2026-12-01",
+      "status": "quiz_weakness",
+      "priority": "high",
+      "due": "2026-12-02",
+      "category": "片語",
+      "observedLevel": 0
     }
   ]
 }
