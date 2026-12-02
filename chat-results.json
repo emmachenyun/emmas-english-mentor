@@ -614,6 +614,117 @@
         "2027-01-01"
       ],
       "rewardsApplied": false
+    },
+    {
+      "id": "2026-12-02-utilize-spelling-3",
+      "completed": "2026-12-02",
+      "type": "Day 11 spelling round 3",
+      "main": {
+        "correct": 2.5,
+        "total": 8
+      },
+      "fullyCorrect": 1,
+      "partialCorrect": 3,
+      "incorrect": 4,
+      "scorePercent": 31.25,
+      "records": [
+        {
+          "question": "1",
+          "term": "navigate",
+          "answer": "navigte",
+          "score": 0,
+          "correct": false,
+          "evidence": "recall",
+          "category": "單字",
+          "observedLevel": 0,
+          "due": "2026-12-03"
+        },
+        {
+          "question": "2",
+          "term": "utilization",
+          "answer": "utilize",
+          "score": 0,
+          "correct": false,
+          "evidence": "recall",
+          "category": "單字",
+          "observedLevel": 0,
+          "due": "2026-12-03"
+        },
+        {
+          "question": "3",
+          "term": "negative",
+          "answer": "nagetive",
+          "score": 0,
+          "correct": false,
+          "evidence": "recall",
+          "category": "單字",
+          "observedLevel": 0,
+          "due": "2026-12-03"
+        },
+        {
+          "question": "4",
+          "term": "navigate online",
+          "answer": "browse internet",
+          "score": 0.5,
+          "correct": false,
+          "evidence": "recall",
+          "category": "片語",
+          "observedLevel": 0,
+          "due": "2026-12-03"
+        },
+        {
+          "question": "5",
+          "term": "utilize",
+          "answer": "utilize website",
+          "score": 0.5,
+          "correct": false,
+          "evidence": "recall",
+          "category": "單字",
+          "observedLevel": 0,
+          "due": "2026-12-03"
+        },
+        {
+          "question": "6",
+          "term": "navigation",
+          "answer": "navigate",
+          "score": 0,
+          "correct": false,
+          "evidence": "recall",
+          "category": "單字",
+          "observedLevel": 0,
+          "due": "2026-12-03"
+        },
+        {
+          "question": "7",
+          "term": "utilize software",
+          "answer": "utilize software",
+          "score": 1,
+          "correct": true,
+          "evidence": "recall",
+          "category": "片語",
+          "observedLevel": 2,
+          "due": "2026-12-03"
+        },
+        {
+          "question": "8",
+          "term": "make use of programs",
+          "answer": "use program",
+          "score": 0.5,
+          "correct": false,
+          "evidence": "recall",
+          "category": "片語",
+          "observedLevel": 0,
+          "due": "2026-12-03"
+        }
+      ],
+      "reviewDates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-01"
+      ],
+      "rewardsApplied": false
     }
   ],
   "note": "Observed levels are session evidence only; browser mastery is not overwritten. No private diary text.",
@@ -852,6 +963,70 @@
       ],
       "category": "片語",
       "observedLevel": 2
+    },
+    {
+      "term": "negative",
+      "date": "2026-12-02",
+      "due": "2026-12-03",
+      "reviewDates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-01"
+      ],
+      "status": "quiz_weakness",
+      "priority": "high",
+      "category": "單字",
+      "observedLevel": 0
+    },
+    {
+      "term": "navigate online",
+      "date": "2026-12-02",
+      "due": "2026-12-03",
+      "reviewDates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-01"
+      ],
+      "status": "quiz_weakness",
+      "priority": "high",
+      "category": "片語",
+      "observedLevel": 0
+    },
+    {
+      "term": "navigation",
+      "date": "2026-12-02",
+      "due": "2026-12-03",
+      "reviewDates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-01"
+      ],
+      "status": "quiz_weakness",
+      "priority": "high",
+      "category": "單字",
+      "observedLevel": 0
+    },
+    {
+      "term": "make use of programs",
+      "date": "2026-12-02",
+      "due": "2026-12-03",
+      "reviewDates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-01"
+      ],
+      "status": "quiz_weakness",
+      "priority": "high",
+      "category": "片語",
+      "observedLevel": 0
     }
   ]
 }
