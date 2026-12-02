@@ -491,6 +491,55 @@
         "2026-12-31"
       ],
       "rewardsApplied": false
+    },
+    {
+      "id": "2026-12-02-utilize-spelling-1",
+      "completed": "2026-12-02",
+      "type": "Day 11 utilize spelling",
+      "main": {
+        "correct": 0,
+        "total": 3
+      },
+      "records": [
+        {
+          "question": "1",
+          "term": "utilize",
+          "category": "單字",
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-03",
+          "answer": "ulitily"
+        },
+        {
+          "question": "2",
+          "term": "utilization",
+          "category": "單字",
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-03",
+          "answer": "ulitilize"
+        },
+        {
+          "question": "3",
+          "term": "utilize software",
+          "category": "片語",
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-03",
+          "answer": "ulitily software"
+        }
+      ],
+      "reviewDates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-01"
+      ],
+      "rewardsApplied": false
     }
   ],
   "note": "Observed levels are session evidence only; browser mastery is not overwritten. No private diary text.",
@@ -663,6 +712,70 @@
       "status": "quiz_weakness",
       "priority": "high",
       "due": "2026-12-02",
+      "category": "片語",
+      "observedLevel": 0
+    },
+    {
+      "term": "utilize",
+      "date": "2026-12-02",
+      "status": "quiz_weakness",
+      "priority": "high",
+      "due": "2026-12-03",
+      "reviewDates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-01"
+      ],
+      "category": "單字",
+      "observedLevel": 0
+    },
+    {
+      "term": "navigate",
+      "date": "2026-12-02",
+      "status": "not_familiar",
+      "priority": "high",
+      "due": "2026-12-03",
+      "reviewDates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-01"
+      ],
+      "category": "單字",
+      "observedLevel": null
+    },
+    {
+      "term": "utilization",
+      "date": "2026-12-02",
+      "status": "quiz_weakness",
+      "priority": "high",
+      "due": "2026-12-03",
+      "reviewDates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-01"
+      ],
+      "category": "單字",
+      "observedLevel": 0
+    },
+    {
+      "term": "utilize software",
+      "date": "2026-12-02",
+      "status": "quiz_weakness",
+      "priority": "high",
+      "due": "2026-12-03",
+      "reviewDates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-01"
+      ],
       "category": "片語",
       "observedLevel": 0
     }
