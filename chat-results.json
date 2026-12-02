@@ -540,6 +540,80 @@
         "2027-01-01"
       ],
       "rewardsApplied": false
+    },
+    {
+      "id": "2026-12-02-utilize-spelling-2",
+      "completed": "2026-12-02",
+      "type": "Day 11 spelling round 2",
+      "main": {
+        "correct": 3,
+        "total": 5
+      },
+      "records": [
+        {
+          "question": "1",
+          "term": "utilize",
+          "answer": "t",
+          "expected": "T",
+          "correct": true,
+          "evidence": "scaffolded",
+          "category": "單字",
+          "observedLevel": 1,
+          "due": "2026-12-03"
+        },
+        {
+          "question": "2",
+          "term": "utilize",
+          "answer": "zation",
+          "expected": "IZE",
+          "correct": false,
+          "evidence": "scaffolded",
+          "category": "單字",
+          "observedLevel": 0,
+          "due": "2026-12-03"
+        },
+        {
+          "question": "3",
+          "term": "utilize",
+          "answer": "utilize",
+          "expected": "utilize",
+          "correct": true,
+          "evidence": "recall",
+          "category": "單字",
+          "observedLevel": 2,
+          "due": "2026-12-03"
+        },
+        {
+          "question": "4",
+          "term": "utilize software",
+          "answer": "utilize software",
+          "expected": "utilize software",
+          "correct": true,
+          "evidence": "recall",
+          "category": "片語",
+          "observedLevel": 2,
+          "due": "2026-12-03"
+        },
+        {
+          "question": "5",
+          "term": "navigate",
+          "answer": "navgative",
+          "expected": "navigate",
+          "correct": false,
+          "evidence": "recall",
+          "category": "單字",
+          "observedLevel": 0,
+          "due": "2026-12-03"
+        }
+      ],
+      "reviewDates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-01"
+      ],
+      "rewardsApplied": false
     }
   ],
   "note": "Observed levels are session evidence only; browser mastery is not overwritten. No private diary text.",
@@ -718,6 +792,22 @@
     {
       "term": "utilize",
       "date": "2026-12-02",
+      "status": "improving",
+      "priority": "high",
+      "due": "2026-12-03",
+      "reviewDates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-01"
+      ],
+      "category": "單字",
+      "observedLevel": 2
+    },
+    {
+      "term": "navigate",
+      "date": "2026-12-02",
       "status": "quiz_weakness",
       "priority": "high",
       "due": "2026-12-03",
@@ -730,22 +820,6 @@
       ],
       "category": "單字",
       "observedLevel": 0
-    },
-    {
-      "term": "navigate",
-      "date": "2026-12-02",
-      "status": "not_familiar",
-      "priority": "high",
-      "due": "2026-12-03",
-      "reviewDates": [
-        "2026-12-03",
-        "2026-12-05",
-        "2026-12-09",
-        "2026-12-16",
-        "2027-01-01"
-      ],
-      "category": "單字",
-      "observedLevel": null
     },
     {
       "term": "utilization",
@@ -766,8 +840,8 @@
     {
       "term": "utilize software",
       "date": "2026-12-02",
-      "status": "quiz_weakness",
-      "priority": "high",
+      "status": "improving",
+      "priority": "medium",
       "due": "2026-12-03",
       "reviewDates": [
         "2026-12-03",
@@ -777,7 +851,7 @@
         "2027-01-01"
       ],
       "category": "片語",
-      "observedLevel": 0
+      "observedLevel": 2
     }
   ]
 }
