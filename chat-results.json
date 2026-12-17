@@ -725,6 +725,282 @@
         "2027-01-01"
       ],
       "rewardsApplied": false
+    },
+    {
+      "id": "2026-12-17-day2-evening",
+      "date": "2026-12-17",
+      "completed": "2026-12-17",
+      "type": "Day 2 晚間英文複習與練習",
+      "period": "evening",
+      "correct": 11,
+      "total": 20,
+      "main": {
+        "correct": 11,
+        "total": 20
+      },
+      "fullyCorrect": 10,
+      "partialCorrect": 2,
+      "incorrect": 8,
+      "scorePercent": 55,
+      "records": [
+        {
+          "question": "1",
+          "term": "misconception",
+          "category": "單字",
+          "answer": "錯誤觀念",
+          "expected": "錯誤觀念",
+          "score": 1,
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "2",
+          "term": "reluctant",
+          "category": "單字",
+          "answer": "不值得的",
+          "expected": "不情願的",
+          "score": 0,
+          "correct": false,
+          "evidence": "recognition",
+          "observedLevel": 0,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "3",
+          "term": "vulnerable",
+          "category": "單字",
+          "answer": "脆弱的",
+          "expected": "脆弱的",
+          "score": 1,
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "4",
+          "term": "rewarding",
+          "category": "單字",
+          "answer": "有意義的",
+          "expected": "有成就感的",
+          "score": 1,
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "5",
+          "term": "suffocated",
+          "category": "單字",
+          "answer": "喘不過氣的",
+          "expected": "喘不過氣的",
+          "score": 1,
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "6",
+          "term": "optimistic",
+          "category": "單字",
+          "answer": "oppolize",
+          "expected": "optimistic",
+          "score": 0,
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "7",
+          "term": "utilize",
+          "category": "單字",
+          "answer": "ultilize",
+          "expected": "utilize",
+          "score": 0,
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "8",
+          "term": "navigate",
+          "category": "單字",
+          "answer": "nagative",
+          "expected": "navigate",
+          "score": 0,
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "9",
+          "term": "gratitude",
+          "category": "單字",
+          "answer": "graceful",
+          "expected": "gratitude",
+          "score": 0,
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "10",
+          "term": "accommodation",
+          "category": "單字",
+          "answer": "",
+          "expected": "accommodation",
+          "score": 0,
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "11",
+          "term": "名詞子句 DO",
+          "category": "文法",
+          "answer": "DO",
+          "expected": "DO",
+          "score": 1,
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "12",
+          "term": "名詞子句 OC",
+          "category": "文法",
+          "answer": "OC",
+          "expected": "OC",
+          "score": 1,
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "13",
+          "term": "名詞子句 AC",
+          "category": "文法",
+          "answer": "AC",
+          "expected": "AC",
+          "score": 1,
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "14",
+          "term": "名詞子句 S",
+          "category": "文法",
+          "answer": "S",
+          "expected": "S",
+          "score": 1,
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "15",
+          "term": "名詞子句 SC",
+          "category": "文法",
+          "answer": "DO",
+          "expected": "SC",
+          "score": 0,
+          "correct": false,
+          "evidence": "recognition",
+          "observedLevel": 0,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "16",
+          "term": "名詞子句 IO",
+          "category": "文法",
+          "answer": "IO",
+          "expected": "IO",
+          "score": 1,
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "17",
+          "term": "第二類條件句",
+          "category": "文法",
+          "answer": "will study",
+          "expected": "would study",
+          "score": 0,
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "18",
+          "term": "間接問句",
+          "category": "文法",
+          "answer": "she lives",
+          "expected": "she lives",
+          "score": 1,
+          "correct": true,
+          "evidence": "recognition",
+          "observedLevel": 1,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "19",
+          "term": "look forward to + V-ing",
+          "category": "文法與片語",
+          "answer": "I am expect to meet you again.",
+          "expected": "I look forward to seeing you again.",
+          "score": 0.5,
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-18"
+        },
+        {
+          "question": "20",
+          "term": "although + 過去式",
+          "category": "文法與片語",
+          "answer": "Although I am tired, I still finish the homework.",
+          "expected": "Although I was tired, I still finished my homework.",
+          "score": 0.5,
+          "correct": false,
+          "evidence": "recall",
+          "observedLevel": 0,
+          "due": "2026-12-18"
+        }
+      ],
+      "reviewDates": [
+        "2026-12-18",
+        "2026-12-20",
+        "2026-12-24",
+        "2026-12-31",
+        "2027-01-16"
+      ],
+      "writing": {
+        "topics": [
+          "past tense",
+          "comma splice",
+          "be absent from",
+          "teach/taught",
+          "relative clause"
+        ]
+      },
+      "rewardsApplied": false
     }
   ],
   "note": "Observed levels are session evidence only; browser mastery is not overwritten. No private diary text.",
